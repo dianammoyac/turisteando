@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Turisteando - GA7</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* estilo simple para que todo se vea bien sin CSS externo */
+    body { font-family: Arial, sans-serif; margin: 2rem; background: #f7f7f7; }
+    .card { background: white; padding: 1rem 1.5rem; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); max-width: 420px; margin: auto; }
+    .error { color: #b00020; }
+    .success { color: #006400; }
+    label { display:block; margin-top:0.6rem; }
+    input[type="text"], input[type="password"] { width:100%; padding:0.6rem; margin-top:0.2rem; box-sizing: border-box; }
+    button { margin-top:1rem; padding:0.6rem 1rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    {% include "partials/messages.html" %}
+    {% block content %}{% endblock %}
+    <hr>
+    <footer style="font-size:0.9rem; color:#777">Entrega GA7 - Turisteando.co</footer>
+  </div>
+</body>
+</html>

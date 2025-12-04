@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h2>Iniciar sesión</h2>
+  <form method="post" action="{{ url_for('main.login_post') }}">
+    <label for="correo">Correo</label>
+    <input id="correo" name="correo" type="text" value="{{ correo_prefill }}" required />
+
+    <label for="contraseña">Contraseña</label>
+    <input id="contraseña" name="contraseña" type="password" required />
+
+    <button type="submit">Ingresar</button>
+  </form>
+
+  <p style="margin-top:1rem; font-size:0.9rem; color:#555">
+    Ejemplo: prueba con <strong>prueba@sena.edu.co</strong> contraseña <strong>sena2025</strong>
+  </p>
+{% endblock %}
